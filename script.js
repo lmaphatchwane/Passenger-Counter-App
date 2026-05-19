@@ -34,16 +34,12 @@ function save() {
     count = 0;
 }
 
-//  function resetCount() {
-//      // 1. Set the variable back to 0/
-//      count = 0;
+  function resetCount() {
+      // 1. Set the variable back to 0/
+      count = 0;
     
-//      // 2. Update the display on the screen
-//      countEl.innerText = count;
+     // 2. Update the display on the screen
+      countEl.innerText = count;
     
-//     console.log("Counter reset to 0");
-//  }
-
-
-
-
+     console.log("Counter reset to 0");
+}
